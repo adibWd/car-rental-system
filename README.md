@@ -56,6 +56,6 @@ Author
 <p> <b>Name:</b> Adib Hassan <br> <b>ID:</b> 0242220005101521 <br> <b>Department:</b> Computer Science & Engineering <br> <b>University:</b> Daffodil International University </p>
 Conclusion
 This project successfully demonstrates the real-world implementation of Java OOP concepts, along with file handling and error handling.
-It is simple, modular, and can be easily extended for advanced features.
+It is simple, modular, and can be easily extended for advanced features and so on.
 
     
