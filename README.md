@@ -1,6 +1,6 @@
-🚗 Car Rental System (Java OOP Project)
+Car Rental System (Java OOP Project)
 <p align="center"> <b>A console-based Car Rental System built using Java and Object-Oriented Programming principles.</b> </p>
-📌 Project Overview
+Project Overview
 
 The Car Rental System is a console-based Java application that allows users to manage vehicle rentals efficiently.
 It demonstrates the practical implementation of core Object-Oriented Programming (OOP) concepts along with file handling and error handling.
@@ -11,7 +11,7 @@ View available vehicles
 Rent cars or bikes
 Calculate rental cost
 Store rental history in a file
-🎯 Features
+Features
 <ul> <li>🚘 View available vehicles</li> <li>📅 Rent vehicles based on number of days</li> <li>💰 Automatic cost calculation</li> <li>📁 File handling (store rental logs)</li> <li>⚠️ Error handling using try-catch</li> <li>🔁 Menu-driven console interface</li> </ul>
 OOP Concepts Used
 <table> <tr> <th>Concept</th> <th>Implementation</th> </tr> <tr> <td><b>Encapsulation</b></td> <td>Private variables with getters/setters in Vehicle class</td> </tr> <tr> <td><b>Inheritance</b></td> <td>Car and Bike classes extend Vehicle</td> </tr> <tr> <td><b>Abstraction</b></td> <td>Abstract class Vehicle with abstract method calculateCost()</td> </tr> <tr> <td><b>Polymorphism</b></td> <td>Method overriding of calculateCost() in subclasses</td> </tr> <tr> <td><b>Interface</b></td> <td>Optional Rentable interface for cost calculation</td> </tr> </table>
