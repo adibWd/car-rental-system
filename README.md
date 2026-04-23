@@ -57,5 +57,5 @@ Author
 Conclusion
 This project successfully demonstrates the real-world implementation of Java OOP concepts, along with file handling and error handling.
 It is simple, modular, and can be easily extended for advanced features and so on.
-
+Project supports Git branching and conflict resolution demo.
     
